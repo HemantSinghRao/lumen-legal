@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumen — Terms of Service</title>
+<style>
+  :root { --bg:#0E0D0C; --surface:#1A1917; --border:rgba(255,255,255,.08);
+          --text:#F5F1EA; --dim:#A8A29A; --accent:#6E63F2; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width:720px; margin:0 auto; padding:48px 24px 80px; }
+  a.back { color:var(--accent); text-decoration:none; font-weight:600; font-size:14px; }
+  h1 { font-size:32px; font-weight:800; letter-spacing:-.6px; margin:24px 0 4px; }
+  .updated { color:var(--dim); margin:0 0 32px; }
+  h2 { font-size:20px; font-weight:700; letter-spacing:-.3px; margin:36px 0 10px; }
+  p { margin:0 0 14px; }
+  strong { color:#fff; }
+  a { color:var(--accent); }
+  .caps { font-size:14.5px; color:var(--dim); }
+  .foot { color:var(--dim); font-size:14px; margin-top:40px; border-top:1px solid var(--border); padding-top:20px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="./index.html">← Lumen</a>
+  <h1>Terms of Service</h1>
+  <p class="updated">Last updated: 12 July 2026</p>
+
+  <p>By installing or using Lumen ("the app"), you agree to these Terms. If you do not agree, do not use the app.</p>
+
+  <h2>1. What Lumen is</h2>
+  <p>Lumen is a bring-your-own-storage photo and video backup tool. It copies media from your device <strong>directly to a cloud storage bucket that you own and control</strong> (e.g. Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, or self-hosted MinIO), using storage credentials <strong>you</strong> provide. We do not operate a server that receives, stores, or processes your photos, videos, or credentials.</p>
+
+  <h2>2. Your storage, your content, your responsibility</h2>
+  <p>You are solely responsible for the storage account you connect, its configuration, its costs, and everything stored in it. You are solely responsible for the content you back up. Because your media goes to your own bucket and never to us, we do not host, monitor, moderate, or have any access to it. You must have the right to store and share any content you use with the app. Your storage provider is the data controller for the content in your bucket.</p>
+
+  <h2>3. Acceptable use</h2>
+  <p>You must not use Lumen to store, back up, or share content that is unlawful, or to engage in any unlawful activity. Without limiting that, <strong>child sexual abuse and exploitation (CSAE) material is strictly prohibited</strong>, as is any content that sexually exploits or endangers minors. Such material is illegal; if you encounter or are aware of it, report it to your local authorities (and, in the US, to the NCMEC CyberTipline at <a href="https://report.cybertip.org">report.cybertip.org</a>). Because Lumen stores content only in your own private bucket and we have no access to it, enforcement of content stored there is a matter for you, your storage provider, and law enforcement. To report a concern about the app itself, contact us at the address below.</p>
+
+  <h2>4. No warranty — verify your backups</h2>
+  <p class="caps">THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.</p>
+  <p><strong>Lumen is a convenience, not a guarantee.</strong> A backup can fail or be incomplete for reasons outside our control (network issues, provider outages, misconfigured buckets, OS restrictions, insufficient storage). <strong>Do not rely on Lumen as your only copy of important media.</strong> Always keep an independent backup and confirm that files you care about actually arrived in your bucket before deleting the local originals.</p>
+
+  <h2>5. Deleting local copies ("Free up space")</h2>
+  <p>The app can delete backed-up originals from your device to reclaim space. It only offers this for items it has recorded as present in your bucket, requires your confirmation, and uses the operating system's deletion flow. <strong>Deletion is permanent on the device.</strong> You are responsible for confirming a file is safely in your bucket before removing the local copy. We are not liable for data you delete.</p>
+
+  <h2>6. Limitation of liability</h2>
+  <p>To the maximum extent permitted by law, we will not be liable for any indirect, incidental, special, consequential, or punitive damages, or for any loss of data, media, profits, or storage costs, arising out of or related to your use of the app — including lost or unrecoverable photos or videos. Our total liability for any claim relating to the app will not exceed the amount you paid us for it (which, for the free version, is zero).</p>
+
+  <h2>7. Third-party services</h2>
+  <p>The app relies on your chosen storage provider and on crash-diagnostics from Sentry (see the Privacy Policy). Your use of your storage provider is governed by your agreement with them. We are not responsible for third-party services.</p>
+
+  <h2>8. Changes</h2>
+  <p>We may update these Terms; the date above will change and material changes will be noted in the app's release notes. Continued use after an update means you accept the revised Terms.</p>
+
+  <div class="foot">Contact: <a href="mailto:hemant@e6x.io">hemant@e6x.io</a></div>
+</div>
+</body>
+</html>
